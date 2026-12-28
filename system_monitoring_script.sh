@@ -48,6 +48,7 @@ log "====================${TIMESTAMP}======================"
 if [[ "$MEM_USAGE" -gt "$MEM_THRESHOLD" || "$DISK_USAGE" -gt "$DISK_THRESHOLD" ]]; then
     if echo -e "$EMAIL_BODY" | mail -s "SYSTEM HEALTH ALERT" "$RECIPIENT_EMAIL";
     log "${TIMESTAMP} --- MAIL SEND SUCCESSFULLY"
-else 
+    else 
     log "${TIMESTAMP} --- [ERROR] Failed to send alert email."
+    fi
 fi
