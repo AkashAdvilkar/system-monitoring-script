@@ -24,7 +24,7 @@ sudo apt update && sudo apt install msmtp msmtp-mta mailutils -y
 ```
 ### 2. Configure Gmail SMTP
 Create ~/.msmtprc (or /etc/msmtprc for system-wide access) and add your SMTP provider's details 
----
+---bash
 defaults
 auth           on
 tls            on
