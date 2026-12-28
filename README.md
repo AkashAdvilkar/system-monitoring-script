@@ -104,9 +104,11 @@ You can use `cron` to run the monitoring script automatically at regular interva
 ============SYSTEM HEALTH CHECK 2026-12-28 20:27:41============
 
 [OK] Disk usage is normal: 68%
+
 [OK] Memory usage is normal: 14%
 
 ===Top 10 memory consuming process===
+
     PID COMMAND         %MEM %CPU
    1097 dockerd          2.7  3.3
     955 snapd            1.3  1.5
@@ -120,6 +122,7 @@ You can use `cron` to run the monitoring script automatically at regular interva
     516 systemd-udevd    0.3  0.8
 
 ===Top 10 cpu consuming process===
+
     PID COMMAND         %CPU %MEM
    1458 system_monitor. 14.2  0.1
       1 systemd          7.8  0.4
@@ -131,5 +134,7 @@ You can use `cron` to run the monitoring script automatically at regular interva
     516 systemd-udevd    0.8  0.3
     953 networkd-dispat  0.7  0.8
    1381 systemd          0.7  0.3
+   
 ====================2026-12-28 20:27:41======================
+
 ```
