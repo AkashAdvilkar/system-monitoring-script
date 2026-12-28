@@ -132,6 +132,4 @@ You can use `cron` to run the monitoring script automatically at regular interva
     953 networkd-dispat  0.7  0.8
    1381 systemd          0.7  0.3
 ====================2026-12-28 20:27:41======================
-
-MAIL SENT SUCCESSFULLY
 ```
